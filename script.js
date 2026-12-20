@@ -1,4 +1,4 @@
-const CHAT_PROPERTY_ID ="6b2833777048c643e99d3b68";
+const CHAT_PROPERTY_ID = "6b2833777048c643e99d3b68";
 const CHAT_WIDGET_ID = "1kaagi7qn";
 
 const quantitySelect = document.querySelector("#quantity");
