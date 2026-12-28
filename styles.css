@@ -1,5 +1,6 @@
 :root {
-  color-scheme: dark;
+
+}
   --ink: #f1f5f2;
   --muted: #aab5af;
   --paper: #080a09;
@@ -9,6 +10,8 @@
   --green-dark: #9cd5b5;
   --mint: #1b3025;
   --gold: #efbd65;
+{
+
 }
 
 * { box-sizing: border-box; }
