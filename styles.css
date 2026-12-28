@@ -1,35 +1,19 @@
 :root {
-
-}
+  color-scheme: dark;
   --ink: #f1f5f2;
-  --muted: #aab5af;
+  --muted: #c2cec6;
   --paper: #080a09;
   --surface: #141715;
-  --line: #29312d;
+  --line: #35433a;
   --green: #65b889;
-  --green-dark: #9cd5b5;
+  --green-dark: #aee4c3;
   --mint: #1b3025;
   --gold: #efbd65;
-{
-
 }
 
 * { box-sizing: border-box; }
 
 html { scroll-behavior: smooth; }
-<!--Start of Tawk.to Script-->
-<script type="text/javascript">
-var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
-(function(){
-var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
-s1.async=true;
-s1.src='https://embed.tawk.to/6b2833777048c643e99d3b68/1kaagi7qn';
-s1.charset='UTF-8';
-s1.setAttribute('crossorigin','*');
-s0.parentNode.insertBefore(s1,s0);
-})();
-</script>
-<!--End of Tawk.to Script-->
 
 body {
   min-width: 320px;
@@ -109,8 +93,8 @@ button, select { font: inherit; }
   border: 1px solid #27332d;
   border-radius: 28px;
   background:
-    radial-gradient(ellipse at 50% 42%, rgba(139,188,159,.18) 0 18%, transparent 58%),
-    linear-gradient(145deg, #111714 4%, #18221c 54%, #101512 100%);
+    radial-gradient(ellipse at 50% 42%, rgba(163,210,180,.25) 0 18%, transparent 58%),
+    linear-gradient(145deg, #19251d 4%, #2a3a2f 54%, #202c24 100%);
 }
 
 .product-art::before,
@@ -295,9 +279,10 @@ h1 {
 
 .price-card {
   padding: 20px;
-  border: 1px solid var(--line);
+  border: 1px solid #d1dfd4;
   border-radius: 17px;
-  background: var(--surface);
+  background: #e5eee7;
+  color: #17231b;
   box-shadow: 0 12px 30px rgba(30,60,44,.05);
 }
 
@@ -309,16 +294,16 @@ h1 {
 }
 
 .price-heading { margin-bottom: 12px; font-size: .88rem; font-weight: 750; }
-.price-note { color: var(--muted); font-size: .75rem; font-weight: 600; }
+.price-note { color: #46564b; font-size: .75rem; font-weight: 600; }
 
 select {
   width: 100%;
   min-height: 48px;
   padding: 0 13px;
-  border: 1px solid var(--line);
+  border: 1px solid #b9c9bd;
   border-radius: 10px;
-  background: #0e110f;
-  color: var(--ink);
+  background: #f7faf7;
+  color: #17231b;
   cursor: pointer;
 }
 
@@ -331,12 +316,12 @@ button:focus-visible {
 .total-row {
   margin: 16px 0;
   padding-top: 14px;
-  border-top: 1px solid var(--line);
-  color: var(--muted);
+  border-top: 1px solid #c9d7cc;
+  color: #46564b;
   font-size: .9rem;
 }
 
-.total-row strong { color: var(--ink); font-size: 1.15rem; }
+.total-row strong { color: #17231b; font-size: 1.15rem; }
 
 .button {
   width: 100%;
@@ -360,11 +345,11 @@ button:focus-visible {
 .chat-status {
   min-height: 1.35rem;
   margin: 9px 0 0;
-  color: var(--muted);
+  color: #46564b;
   font-size: .75rem;
 }
 
-.chat-status.is-error { color: #9c422f; }
+.chat-status.is-error { color: #9b3024; }
 
 .delivery {
   margin-top: 19px;
@@ -400,14 +385,15 @@ button:focus-visible {
 .details article {
   min-height: 155px;
   padding: 21px;
-  border: 1px solid var(--line);
+  border: 1px solid #cbd9ce;
   border-radius: 15px;
-  background: rgba(20,23,21,.82);
+  background: #dce8df;
+  color: #17231b;
 }
 
-.detail-number { color: #85a893; font-size: .76rem; font-weight: 800; letter-spacing: .1em; }
+.detail-number { color: #3e7352; font-size: .76rem; font-weight: 800; letter-spacing: .1em; }
 .details h2 { margin: 8px 0 5px; font-size: 1rem; letter-spacing: -.02em; }
-.details p { margin: 0; color: var(--muted); font-size: .82rem; }
+.details p { margin: 0; color: #39483e; font-size: .82rem; }
 
 footer {
   padding: 24px 28px 30px;
