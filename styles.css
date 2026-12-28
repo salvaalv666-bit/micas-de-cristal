@@ -1,13 +1,13 @@
 :root {
-  color-scheme: blue;
-  --ink: #1d2925;
-  --muted: #65736d;
-  --paper: #f5f7f2;
-  --surface: #ffffff;
-  --line: #e1e7df;
-  --green: #2b674e;
-  --green-dark: #1e4f3b;
-  --mint: #dcece1;
+  color-scheme: dark;
+  --ink: #f1f5f2;
+  --muted: #aab5af;
+  --paper: #080a09;
+  --surface: #141715;
+  --line: #29312d;
+  --green: #65b889;
+  --green-dark: #9cd5b5;
+  --mint: #1b3025;
   --gold: #efbd65;
 }
 
@@ -76,9 +76,9 @@ button, select { font: inherit; }
   align-items: center;
   gap: 8px;
   padding: 7px 12px;
-  border: 1px solid #d5e4d8;
+  border: 1px solid #2d4336;
   border-radius: 999px;
-  background: #edf5ed;
+  background: #17231d;
   color: var(--green-dark);
   font-size: .8rem;
   font-weight: 700;
@@ -103,11 +103,11 @@ button, select { font: inherit; }
   display: grid;
   place-items: center;
   overflow: hidden;
-  border: 1px solid #e8eee6;
+  border: 1px solid #27332d;
   border-radius: 28px;
   background:
-    radial-gradient(ellipse at 50% 42%, rgba(255,255,255,.92) 0 18%, transparent 58%),
-    linear-gradient(145deg, #eaf1e7 4%, #dcebe1 54%, #d6e5db 100%);
+    radial-gradient(ellipse at 50% 42%, rgba(139,188,159,.18) 0 18%, transparent 58%),
+    linear-gradient(145deg, #111714 4%, #18221c 54%, #101512 100%);
 }
 
 .product-art::before,
@@ -314,7 +314,7 @@ select {
   padding: 0 13px;
   border: 1px solid var(--line);
   border-radius: 10px;
-  background: #fbfcfa;
+  background: #0e110f;
   color: var(--ink);
   cursor: pointer;
 }
@@ -345,7 +345,7 @@ button:focus-visible {
   border: 0;
   border-radius: 10px;
   background: var(--green);
-  color: white;
+  color: #07110b;
   font-weight: 750;
   cursor: pointer;
   transition: background .18s ease, transform .18s ease;
@@ -399,7 +399,7 @@ button:focus-visible {
   padding: 21px;
   border: 1px solid var(--line);
   border-radius: 15px;
-  background: rgba(255,255,255,.7);
+  background: rgba(20,23,21,.82);
 }
 
 .detail-number { color: #85a893; font-size: .76rem; font-weight: 800; letter-spacing: .1em; }
@@ -409,7 +409,7 @@ button:focus-visible {
 footer {
   padding: 24px 28px 30px;
   border-top: 1px solid var(--line);
-  background: #eef2ec;
+  background: #0d100e;
   color: var(--muted);
   text-align: center;
   font-size: .76rem;
